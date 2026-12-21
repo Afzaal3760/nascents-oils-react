@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-white font-sans text-cocoa antialiased;
+  overflow-x: hidden;
+}
+
+section[id] {
+  scroll-margin-top: 120px;
+}
+
+.eyebrow {
+  @apply text-[11px] font-semibold uppercase tracking-[0.32em] text-cocoa sm:text-xs;
+}
+
+.btn-filled {
+  @apply inline-flex items-center justify-center gap-2 rounded-full bg-cocoa px-7 py-3.5 text-xs font-semibold uppercase tracking-[0.14em] text-white shadow-[0_14px_30px_rgba(54,26,13,0.22)] transition hover:bg-[#4a2412] hover:shadow-[0_18px_36px_rgba(54,26,13,0.28)];
+}
+
+.btn-outline {
+  @apply inline-flex items-center justify-center gap-2 rounded-full border border-cocoa/70 bg-transparent px-7 py-3.5 text-xs font-semibold uppercase tracking-[0.14em] text-cocoa transition hover:bg-cocoa hover:text-white;
+}
+
+.container-x {
+  @apply mx-auto w-full max-w-[1440px] px-5 sm:px-10 lg:px-[97px];
+}
