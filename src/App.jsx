@@ -15,6 +15,7 @@ import Footer from './components/Footer.jsx';
 import CartDrawer from './components/CartDrawer.jsx';
 import QuizModal from './components/QuizModal.jsx';
 import SearchOverlay from './components/SearchOverlay.jsx';
+import ScrollToTop from './components/ScrollToTop.jsx';
 import { products } from './data/products.js';
 
 export default function App() {
@@ -102,6 +103,7 @@ export default function App() {
       />
       <QuizModal open={quizOpen} onClose={() => setQuizOpen(false)} onAddToBag={addToBag} />
       <SearchOverlay open={searchOpen} onClose={() => setSearchOpen(false)} onAddToBag={addToBag} />
+      <ScrollToTop />
 
       <AnimatePresence>
         {toast && (

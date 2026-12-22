@@ -96,7 +96,7 @@ export default function Loader({ duration = 4000 }) {
             <img
               src={LOGO_URL}
               alt="NaScents Oils"
-              className="h-auto w-full select-none object-contain drop-shadow-[0_2px_10px_rgba(54,26,13,0.06)]"
+              className="h-auto w-full select-none object-contain"
               draggable="false"
             />
 

@@ -1,4 +1,4 @@
-﻿import { useState } from 'react';
+import { useState } from 'react';
 import { motion } from 'framer-motion';
 import { LuArrowRight, LuChevronLeft, LuChevronRight } from 'react-icons/lu';
 import SectionHeading from './SectionHeading.jsx';
@@ -45,7 +45,13 @@ export default function Categories() {
       <div className="container-x">
         <SectionHeading
           eyebrow="Shop by Category"
-          title="Find Your Signature Experience"
+          title={
+            <>
+              Find Your
+              <br className="md:hidden" /> Signature Experience
+            </>
+          }
+          titleClassName="max-w-none text-[26px] sm:text-[44px]"
           sub="Explore carefully curated essentials designed to elevate your everyday rituals."
         />
         <div className="mt-12 md:hidden">
