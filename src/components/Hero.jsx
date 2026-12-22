@@ -117,7 +117,7 @@ export default function Hero({ onQuizOpen }) {
               }`}
             />
             <div className="absolute inset-0 z-[1] bg-white/60 md:hidden" />
-            <div className="relative z-10 mx-auto flex h-full w-full max-w-[1440px] items-center px-6 sm:px-8 lg:px-[97px]">
+            <div className="relative z-10 mx-auto flex h-full w-full max-w-[1440px] items-center px-6 sm:px-8 lg:px-28">
               <div
                 className={`w-full max-w-[560px] will-change-[transform,opacity] ${
                   isActive

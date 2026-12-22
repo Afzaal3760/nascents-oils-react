@@ -28,9 +28,34 @@ export default function App() {
   const [toast, setToast] = useState(null);
 
   useEffect(() => {
+    const previousScrollRestoration =
+      'scrollRestoration' in window.history ? window.history.scrollRestoration : undefined;
+
+    if ('scrollRestoration' in window.history) {
+      window.history.scrollRestoration = 'manual';
+    }
+
     const timer = setTimeout(() => setLoading(false), 4000);
-    return () => clearTimeout(timer);
+
+    return () => {
+      clearTimeout(timer);
+      if ('scrollRestoration' in window.history && previousScrollRestoration) {
+        window.history.scrollRestoration = previousScrollRestoration;
+      }
+    };
   }, []);
+
+  useEffect(() => {
+    if (loading) return undefined;
+
+    const scrollToHero = () => {
+      document.getElementById('home')?.scrollIntoView({ block: 'start', behavior: 'auto' });
+    };
+
+    // Wait for the loader exit animation and browser scroll restoration to finish.
+    const timer = window.setTimeout(scrollToHero, 750);
+    return () => window.clearTimeout(timer);
+  }, [loading]);
 
   const cartItems = useMemo(
     () =>
