@@ -27,7 +27,7 @@ export default function Layering() {
           transition={{ duration: 0.6 }}
         >
           <p className="eyebrow">Fragrance Layering</p>
-          <h2 className="mt-4 font-serif text-4xl font-bold leading-[1.1] sm:text-5xl lg:text-[54px]">
+          <h2 className="mt-4 font-serif text-2xl font-bold leading-[1.1] md:text-4xl lg:text-[54px]">
             Layer Your Scent.<br />Create Your Signature.
           </h2>
           <p className="mt-5 max-w-[520px] text-[16px] leading-relaxed text-cocoa/75">
@@ -42,18 +42,18 @@ export default function Layering() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.5, delay: i * 0.1 }}
-                className={`px-2 text-center sm:px-5 ${i > 0 ? 'border-l border-cocoa/15' : ''}`}
+                className={`px-1 text-center sm:px-5 ${i > 0 ? 'border-l border-cocoa/15' : ''}`}
               >
-                <span className="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-[#F5E6D8] text-cocoa sm:h-16 sm:w-16">
+                <span className="mx-auto flex h-11 w-11 items-center justify-center rounded-full bg-[#F5E6D8] text-cocoa sm:h-16 sm:w-16">
                   <step.icon size={24} strokeWidth={1.6} />
                 </span>
-                <p className="mt-3 font-serif text-lg font-medium sm:text-[22px]">{step.title}</p>
-                <p className="mx-auto mt-1 max-w-[150px] text-xs leading-snug text-cocoa/70 sm:text-sm">{step.text}</p>
+                <p className="mt-3 font-serif text-sm font-medium sm:text-[22px]">{step.title}</p>
+                <p className="mx-auto mt-1 max-w-[150px] text-[10px] leading-snug text-cocoa/70 sm:text-sm">{step.text}</p>
               </motion.div>
             ))}
           </div>
 
-          <a href="#bestsellers" className="btn-filled mt-10 w-full max-w-[500px] !justify-between !px-10 !py-4">
+          <a href="#bestsellers" className="btn-filled mt-10 w-full sm:max-w-[500px] !justify-between !sm:px-10 px-2 !py-3">
             <span className="flex-1 text-center">Explore Layering Guide</span>
             <LuArrowRight size={16} />
           </a>

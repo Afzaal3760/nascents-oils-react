@@ -17,30 +17,21 @@ export default function TopBar({ cartCount, onCartOpen, onSearchOpen }) {
 
   return (
     <>
-      {/* Sticky unit: announcement bar + header stick together */}
-      <div className="sticky top-0 z-[60] shadow-[0_6px_24px_rgba(54,26,13,0.08)]">
-        <div className="bg-cocoa text-white">
-          <div className="container-x flex items-center justify-center gap-4 py-2.5 text-center">
-            <span className="hidden h-px w-16 bg-tan/70 sm:block" />
-            <p className="flex items-center gap-2 text-[11px] font-medium tracking-[0.08em] sm:text-xs">
-              <LuTruck size={15} className="shrink-0 text-tan" />
-              Complimentary Shipping on Orders Above $75
-            </p>
-            <span className="hidden h-px w-16 bg-tan/70 sm:block" />
-          </div>
+      <div className="fixed inset-x-0 top-0 z-[70] h-[37px] bg-cocoa text-white">
+        <div className="container-x flex h-full items-center justify-center gap-4 text-center">
+          <span className="hidden h-px w-16 bg-tan/70 sm:block" />
+          <p className="flex items-center gap-2 sm:text-[11px] text-[10px] font-medium tracking-[0.08em] sm:text-xs">
+            <LuTruck size={15} className="shrink-0 text-tan" />
+            Complimentary Shipping on Orders Above $75
+          </p>
+          <span className="hidden h-px w-16 bg-tan/70 sm:block" />
         </div>
+      </div>
+      <div aria-hidden="true" className="h-[37px]" />
 
-        <header className="bg-cream/95 backdrop-blur">
-          <div className="container-x flex items-center justify-between gap-4 py-4">
-            <button
-              className="rounded-full p-2 transition hover:bg-peach lg:hidden"
-              onClick={() => setMenuOpen(true)}
-              aria-label="Open menu"
-            >
-              <LuMenu size={22} />
-            </button>
-
-            <a href="#home" className="font-serif text-[22px] font-semibold leading-none sm:text-[26px]">
+      <header className="sticky top-[37px] z-[60] bg-cream/95 shadow-[0_6px_24px_rgba(54,26,13,0.08)] backdrop-blur">
+        <div className="container-x flex items-center justify-between gap-4 py-4">
+            <a href="#home" className="font-serif sm:text-[22px] text-[20px] font-semibold leading-none sm:text-[26px]">
               NaScents Oils<sup className="text-xs font-semibold">®</sup>
             </a>
 
@@ -86,7 +77,7 @@ export default function TopBar({ cartCount, onCartOpen, onSearchOpen }) {
               ))}
             </nav>
 
-            <div className="flex items-center gap-1 sm:gap-2">
+            <div className="hidden items-center gap-1 sm:gap-2 lg:flex">
               <button className="rounded-full p-2 transition hover:bg-peach" onClick={onSearchOpen} aria-label="LuSearch">
                 <LuSearch size={20} />
               </button>
@@ -100,9 +91,16 @@ export default function TopBar({ cartCount, onCartOpen, onSearchOpen }) {
                   </span>
               </button>
             </div>
-          </div>
-        </header>
-      </div>
+
+            <button
+              className="ml-auto rounded-full p-2 transition hover:bg-peach lg:hidden"
+              onClick={() => setMenuOpen(true)}
+              aria-label="Open menu"
+            >
+              <LuMenu size={22} />
+            </button>
+        </div>
+      </header>
 
       {/* Mobile menu drawer */}
       <AnimatePresence>
@@ -140,6 +138,34 @@ export default function TopBar({ cartCount, onCartOpen, onSearchOpen }) {
                   </a>
                 ))}
               </nav>
+              <div className="mt-auto flex items-center justify-around border-t border-cocoa/10 pt-5">
+                <button
+                  className="rounded-full p-3 transition hover:bg-peach"
+                  onClick={() => {
+                    setMenuOpen(false);
+                    onSearchOpen();
+                  }}
+                  aria-label="Search"
+                >
+                  <LuSearch size={21} />
+                </button>
+                <button className="rounded-full p-3 transition hover:bg-peach" aria-label="Account">
+                  <LuUser size={21} />
+                </button>
+                <button
+                  className="relative rounded-full p-3 transition hover:bg-peach"
+                  onClick={() => {
+                    setMenuOpen(false);
+                    onCartOpen();
+                  }}
+                  aria-label="Open bag"
+                >
+                  <LuShoppingBag size={21} />
+                  <span className="absolute right-1 top-1 flex h-[18px] min-w-[18px] items-center justify-center rounded-full bg-cocoa px-1 text-[10px] font-bold text-white">
+                    {cartCount}
+                  </span>
+                </button>
+              </div>
             </motion.aside>
           </>
         )}

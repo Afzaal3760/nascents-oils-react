@@ -13,13 +13,13 @@ export default function QuizSection({ onQuizOpen }) {
           className="max-w-[540px]"
         >
           <p className="eyebrow">Fragrance Discovery</p>
-          <h2 className="mt-4 font-serif text-4xl font-bold leading-[1.08] sm:text-5xl lg:text-[56px]">
+          <h2 className="mt-4 font-serif text-3xl font-bold leading-[1.08] md:text-3xl lg:text-[56px]">
             Not Sure Which<br />Scent Is Yours?
           </h2>
-          <p className="mt-6 text-[17px] leading-relaxed text-cocoa/80">
+          <p className="mt-6 sm:text-[17px] text-[14px] leading-relaxed text-cocoa/80">
             Your perfect fragrance starts with<br className="hidden sm:block" /> understanding what you love.
           </p>
-          <p className="mt-5 text-[17px] leading-relaxed text-cocoa/80">
+          <p className="mt-5 sm:text-[17px] text-[14px] leading-relaxed text-cocoa/80">
             Take our fragrance discovery quiz and<br className="hidden sm:block" /> find scents that match your personality.
           </p>
           <button

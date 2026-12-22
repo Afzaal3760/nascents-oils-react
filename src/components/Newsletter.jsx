@@ -34,21 +34,21 @@ export default function Newsletter() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: '-80px' }}
           transition={{ duration: 0.6 }}
-          className="text-center"
+          className="text-left md:text-center"
         >
-          <div className="flex items-center justify-center gap-0">
+          <div className="flex items-center justify-start gap-0 md:justify-center">
             <span className="h-px w-10 bg-cocoa/40 sm:w-12" />
             <p className="eyebrow !text-[14px] !tracking-[0.22em]">Newsletter</p>
             <span className="h-px w-10 bg-cocoa/40 sm:w-12" />
           </div>
-          <h2 className="mt-10 font-serif text-4xl font-bold leading-[1.08] sm:text-5xl lg:mt-12 lg:text-[72px]">
+          <h2 className="mt-10 max-w-[320px] text-balance font-serif text-2xl font-bold leading-[1.08] md:text-4xl md:max-w-none lg:mt-12 lg:text-[72px]">
             A Little More Luxury<br />in Your Inbox.
           </h2>
-          <p className="mx-auto mt-6 max-w-[650px] text-[19px] leading-[1.25] text-cocoa/75 sm:text-[22px] lg:mt-6 lg:text-[28px]">
+          <p className="mx-auto mt-6 max-w-[650px] leading-[1.25] text-cocoa/75 text-[19px] lg:mt-6 sm:text-[28px]">
             Be the first to discover new arrivals, exclusive offers, and fragrance inspiration.
           </p>
           <form onSubmit={submit} className="mx-auto mt-9 flex w-full max-w-[750px] flex-col gap-3 sm:flex-row sm:items-center lg:mt-10">
-            <label className="flex min-w-0 flex-1 items-center gap-3 rounded-full border border-[#DEC5B0] bg-[#FBF6EE] px-6 py-5 sm:py-6">
+            <label className="flex min-w-0 flex-1 items-center gap-3 rounded-full border border-[#DEC5B0] bg-[#FBF6EE] px-6 py-3 sm:py-5">
               <LuMail size={19} className="shrink-0 text-cocoa/70" />
               <input
                 type="email"
@@ -58,7 +58,7 @@ export default function Newsletter() {
                 className="min-w-0 flex-1 bg-transparent text-[16px] outline-none placeholder:text-cocoa/65 sm:text-[18px]"
               />
             </label>
-            <button type="submit" className="btn-filled shrink-0 !px-12 !py-5 sm:!py-6">
+            <button type="submit" className="btn-filled shrink-0 !px-12 !py-3 sm:!py-4">
               Subscribe
             </button>
           </form>

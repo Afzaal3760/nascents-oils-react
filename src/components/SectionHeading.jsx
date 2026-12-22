@@ -7,11 +7,11 @@ export default function SectionHeading({ eyebrow, title, sub }) {
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, margin: '-80px' }}
       transition={{ duration: 0.6 }}
-      className="mx-auto max-w-2xl text-center"
+      className="mx-auto max-w-2xl text-left md:text-center"
     >
       <p className="eyebrow">{eyebrow}</p>
-      <h2 className="mt-4 font-serif text-4xl font-bold leading-tight sm:text-[44px]">{title}</h2>
-      {sub && <p className="mt-4 leading-relaxed text-cocoa/70">{sub}</p>}
+      <h2 className="mt-4 max-w-[320px] text-balance font-serif text-4xl font-bold leading-tight md:max-w-none sm:text-[44px]">{title}</h2>
+      {sub && <p className="mt-4 leading-relaxed text-cocoa/70 md:mx-auto">{sub}</p>}
     </motion.div>
   );
 }
