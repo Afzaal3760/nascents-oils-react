@@ -1,4 +1,4 @@
-import { useState } from 'react';
+﻿import { useState } from 'react';
 import { LuCircleCheck, LuMail } from 'react-icons/lu';
 import { motion } from 'framer-motion';
 
@@ -18,7 +18,7 @@ export default function Newsletter() {
   };
 
   return (
-    <section id="newsletter" className="overflow-hidden bg-white py-12 lg:py-[63px]">
+    <section id="newsletter" className="overflow-hidden bg-white py-12 lg:py-18">
       <div className="mx-auto grid w-full max-w-[1440px] items-center gap-x-8 gap-y-3 px-5 sm:gap-y-0 sm:px-10 lg:grid-cols-[455px_minmax(0,1fr)] lg:grid-rows-[1fr_1fr] lg:gap-x-[100px] lg:px-10">
         {/* Heading block: first on mobile (< sm), second on sm/md, top-right on lg+ */}
         <motion.div
@@ -33,7 +33,7 @@ export default function Newsletter() {
             <p className="eyebrow !text-[14px] !tracking-[0.22em]">Newsletter</p>
             <span className="h-px w-10 bg-cocoa/40 sm:w-12" />
           </div>
-          <h2 className="mt-10 max-w-[320px] text-balance font-serif text-2xl font-bold leading-[1.08] md:max-w-none md:text-4xl lg:mt-12 lg:text-[72px] lg:leading-[1.15]">
+          <h2 className="mt-6 max-w-[320px] text-balance font-serif text-2xl font-bold leading-[1.08] md:max-w-none md:text-4xl lg:mt-8 lg:text-[63px] lg:leading-[1.15]">
             A Little More Luxury<br />in Your Inbox.
           </h2>
         </motion.div>
@@ -57,7 +57,7 @@ export default function Newsletter() {
           transition={{ duration: 0.6 }}
           className="order-3 text-left sm:order-3 md:text-center lg:col-start-2 lg:row-start-2 lg:self-start"
         >
-          <p className="mx-auto mt-0 max-w-[650px] text-[19px] leading-[1.25] text-cocoa/75 sm:mt-6 sm:text-[28px] lg:mt-6">
+          <p className="mx-auto mt-0 max-w-[650px] text-[19px] leading-[1.25] text-cocoa/75 sm:mt-6 sm:text-[25px] lg:mt-4">
             Be the first to discover new arrivals, exclusive offers, and fragrance inspiration.
           </p>
           <form onSubmit={submit} className="mx-auto mt-9 flex w-full max-w-[750px] flex-col gap-3 sm:flex-row sm:items-center lg:mt-10">
@@ -71,7 +71,7 @@ export default function Newsletter() {
                 className="min-w-0 flex-1 bg-transparent text-[16px] outline-none placeholder:text-cocoa/65 sm:text-[18px]"
               />
             </label>
-            <button type="submit" className="btn-filled shrink-0 !px-12 !py-3 sm:!py-4">
+            <button type="submit" className="btn-filled shrink-0 !px-12 !py-3 sm:!py-3">
               Subscribe
             </button>
           </form>

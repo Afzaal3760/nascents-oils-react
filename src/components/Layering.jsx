@@ -9,7 +9,7 @@ const steps = [
 
 export default function Layering() {
   return (
-    <section id="layering" className="overflow-hidden bg-white py-16 lg:py-24">
+    <section id="layering" className="overflow-hidden bg-white py-16 lg:py-18">
       <div className="container-x grid items-center gap-10 lg:grid-cols-2 lg:gap-16">
         <motion.img
           initial={{ opacity: 0, scale: 0.97 }}
@@ -27,14 +27,14 @@ export default function Layering() {
           transition={{ duration: 0.6 }}
         >
           <p className="eyebrow">Fragrance Layering</p>
-          <h2 className="mt-4 font-serif text-2xl font-bold leading-[1.1] md:text-4xl lg:text-[54px] lg:leading-[1.15]">
-            Layer Your Scent.<br />Create Your Signature.
+          <h2 className="mt-2 font-serif text-2xl font-bold leading-[1.1] md:text-4xl lg:text-[45px] lg:leading-[1.15]">
+            Layer Your Scent.Create <br /> Your Signature.
           </h2>
-          <p className="mt-5 max-w-[520px] text-[16px] leading-relaxed text-cocoa/75">
+          <p className="mt-3 max-w-[520px] text-[16px] leading-relaxed text-cocoa/75">
             Discover how combining complementary fragrances creates a unique scent experience.
           </p>
 
-          <div className="mt-10 grid grid-cols-3">
+          <div className="mt-6 grid grid-cols-3">
             {steps.map((step, i) => (
               <motion.div
                 key={step.title}
@@ -53,7 +53,7 @@ export default function Layering() {
             ))}
           </div>
 
-          <a href="#bestsellers" className="btn-filled mt-10 w-full sm:max-w-[500px] !justify-between !sm:px-10 px-2 !py-3">
+          <a href="#bestsellers" className="btn-filled mt-6 w-full sm:max-w-[500px] !justify-between !sm:px-10 px-2 !py-3">
             <span className="flex-1 text-center">Explore Layering Guide</span>
             <LuArrowRight size={16} />
           </a>
