@@ -64,14 +64,14 @@ export default function Reviews() {
           <button
             onClick={prev}
             aria-label="Previous review"
-            className="flex h-10 w-10 items-center justify-center rounded-full bg-cocoa text-white shadow-lg"
+            className="carousel-control flex h-10 w-10 items-center justify-center rounded-full"
           >
             <LuChevronLeft size={21} />
           </button>
           <button
             onClick={next}
             aria-label="Next review"
-            className="flex h-10 w-10 items-center justify-center rounded-full bg-cocoa text-white shadow-lg"
+            className="carousel-control flex h-10 w-10 items-center justify-center rounded-full"
           >
             <LuChevronRight size={21} />
           </button>
@@ -79,14 +79,14 @@ export default function Reviews() {
         <button
           onClick={prev}
           aria-label="Previous review"
-          className="absolute left-0 top-1/2 z-20 hidden h-12 w-12 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full bg-[#FFF8F0] text-[#805D45] transition hover:bg-cocoa hover:text-white lg:flex lg:-left-[58px]"
+          className="carousel-control absolute left-0 top-1/2 z-20 hidden h-12 w-12 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full lg:flex lg:-left-[58px]"
         >
           <LuChevronLeft size={21} />
         </button>
         <button
           onClick={next}
           aria-label="Next review"
-          className="absolute right-0 top-1/2 z-20 hidden h-12 w-12 translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full bg-[#FFF8F0] text-[#805D45] transition hover:bg-cocoa hover:text-white lg:flex lg:-right-[58px]"
+          className="carousel-control absolute right-0 top-1/2 z-20 hidden h-12 w-12 translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full lg:flex lg:-right-[58px]"
         >
           <LuChevronRight size={21} />
         </button>

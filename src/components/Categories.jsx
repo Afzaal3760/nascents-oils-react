@@ -66,7 +66,7 @@ export default function Categories() {
               type="button"
               onClick={showPrevious}
               aria-label="Previous category"
-              className="flex h-10 w-10 items-center justify-center rounded-full bg-cocoa text-white shadow-lg"
+              className="carousel-control flex h-10 w-10 items-center justify-center rounded-full"
             >
               <LuChevronLeft size={20} />
             </button>
@@ -74,7 +74,7 @@ export default function Categories() {
               type="button"
               onClick={showNext}
               aria-label="Next category"
-              className="flex h-10 w-10 items-center justify-center rounded-full bg-cocoa text-white shadow-lg"
+              className="carousel-control flex h-10 w-10 items-center justify-center rounded-full"
             >
               <LuChevronRight size={20} />
             </button>

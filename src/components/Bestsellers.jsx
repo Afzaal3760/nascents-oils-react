@@ -84,7 +84,7 @@ export default function Bestsellers({ wishlist, onToggleWishlist, onAddToBag }) 
               type="button"
               onClick={showPrevious}
               aria-label="Previous bestseller"
-              className="flex h-10 w-10 items-center justify-center rounded-full bg-cocoa text-white shadow-lg"
+              className="carousel-control flex h-10 w-10 items-center justify-center rounded-full"
             >
               <LuChevronLeft size={20} />
             </button>
@@ -92,7 +92,7 @@ export default function Bestsellers({ wishlist, onToggleWishlist, onAddToBag }) 
               type="button"
               onClick={showNext}
               aria-label="Next bestseller"
-              className="flex h-10 w-10 items-center justify-center rounded-full bg-cocoa text-white shadow-lg"
+              className="carousel-control flex h-10 w-10 items-center justify-center rounded-full"
             >
               <LuChevronRight size={20} />
             </button>

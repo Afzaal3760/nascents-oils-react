@@ -27,6 +27,10 @@ section[id] {
   @apply inline-flex items-center justify-center gap-2 rounded-full border border-cocoa/70 bg-transparent px-7 py-3.5 text-xs font-semibold uppercase tracking-[0.14em] text-cocoa transition hover:bg-cocoa hover:text-white;
 }
 
+.carousel-control {
+  @apply bg-cocoa text-white shadow-lg transition duration-300 hover:scale-105 hover:bg-black hover:text-white;
+}
+
 .container-x {
   @apply mx-auto w-full max-w-[1440px] px-5 sm:px-10 lg:px-[97px];
 }

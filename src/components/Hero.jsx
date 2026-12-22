@@ -93,8 +93,7 @@ export default function Hero({ onQuizOpen }) {
                 </a>
                 <button
                   onClick={onQuizOpen}
-                  className="btn-outline bg-white/40 px-4 py-2.5 text-[10px] backdrop-blur-[2px] sm:px-5 sm:py-3 sm:text-[11px] lg:px-7 lg:py-3.5 lg:text-xs"
-                  style={{ borderColor: slide.accent, color: slide.accent }}
+                  className="btn-outline border-black bg-black px-4 py-2.5 text-[10px] text-white backdrop-blur-[2px] transition duration-300 hover:bg-white hover:text-black sm:px-5 sm:py-3 sm:text-[11px] lg:px-7 lg:py-3.5 lg:text-xs"
                 >
                   DISCOVER YOUR SCENT
                 </button>
@@ -107,14 +106,14 @@ export default function Hero({ onQuizOpen }) {
       <button
         onClick={showPrevious}
         aria-label="Previous hero slide"
-        className="absolute left-3 top-1/2 z-20 hidden h-10 w-10 -translate-y-1/2 items-center justify-center rounded-full border border-cocoa/20 bg-[#FFF9F1]/90 text-cocoa shadow-sm backdrop-blur-sm transition hover:bg-white lg:flex"
+        className="carousel-control absolute left-3 top-1/2 z-20 hidden h-10 w-10 -translate-y-1/2 items-center justify-center rounded-full border border-cocoa/20 backdrop-blur-sm lg:flex"
       >
         <LuChevronLeft size={18} />
       </button>
       <button
         onClick={showNext}
         aria-label="Next hero slide"
-        className="absolute right-3 top-1/2 z-20 hidden h-10 w-10 -translate-y-1/2 items-center justify-center rounded-full border border-cocoa/20 bg-[#FFF9F1]/90 text-cocoa shadow-sm backdrop-blur-sm transition hover:bg-white lg:flex"
+        className="carousel-control absolute right-3 top-1/2 z-20 hidden h-10 w-10 -translate-y-1/2 items-center justify-center rounded-full border border-cocoa/20 backdrop-blur-sm lg:flex"
       >
         <LuChevronRight size={18} />
       </button>
