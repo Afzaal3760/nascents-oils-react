@@ -1,7 +1,8 @@
-﻿import { useState } from 'react';
+import { useState } from 'react';
 import { motion } from 'framer-motion';
 import { LuArrowRight, LuChevronLeft, LuChevronRight, LuHeart, LuShoppingBag, LuStar } from 'react-icons/lu';
 import SectionHeading from './SectionHeading.jsx';
+import CarouselDots from './CarouselDots.jsx';
 import { products } from '../data/products.js';
 
 const imagePanels = ['#DDB99F', '#D99B9B', '#DDB99F', '#D99B9B'];
@@ -79,7 +80,7 @@ export default function Bestsellers({ wishlist, onToggleWishlist, onAddToBag }) 
               ))}
             </div>
           </div>
-          <div className="mt-5 flex justify-center gap-4">
+          <div className="mt-5 flex items-center justify-center gap-3">
             <button
               type="button"
               onClick={showPrevious}
@@ -88,6 +89,12 @@ export default function Bestsellers({ wishlist, onToggleWishlist, onAddToBag }) 
             >
               <LuChevronLeft size={20} />
             </button>
+            <CarouselDots
+              total={products.length}
+              activeIndex={activeIndex}
+              onSelect={setActiveIndex}
+              label="bestseller"
+            />
             <button
               type="button"
               onClick={showNext}

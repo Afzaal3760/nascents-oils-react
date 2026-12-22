@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { motion } from 'framer-motion';
 import { LuArrowRight, LuChevronLeft, LuChevronRight } from 'react-icons/lu';
 import SectionHeading from './SectionHeading.jsx';
+import CarouselDots from './CarouselDots.jsx';
 import { categories } from '../data/products.js';
 
 export default function Categories() {
@@ -67,7 +68,7 @@ export default function Categories() {
               ))}
             </div>
           </div>
-          <div className="mt-5 flex justify-center gap-4">
+          <div className="mt-5 flex items-center justify-center gap-3">
             <button
               type="button"
               onClick={showPrevious}
@@ -76,6 +77,12 @@ export default function Categories() {
             >
               <LuChevronLeft size={20} />
             </button>
+            <CarouselDots
+              total={categories.length}
+              activeIndex={activeIndex}
+              onSelect={setActiveIndex}
+              label="category"
+            />
             <button
               type="button"
               onClick={showNext}

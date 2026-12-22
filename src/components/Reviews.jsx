@@ -1,6 +1,7 @@
-﻿import { useState } from 'react';
+import { useState } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
 import { LuChevronLeft, LuChevronRight, LuQuote, LuStar } from 'react-icons/lu';
+import CarouselDots from './CarouselDots.jsx';
 import { reviews } from '../data/products.js';
 
 export default function Reviews() {
@@ -50,15 +51,13 @@ export default function Reviews() {
           </AnimatePresence>
         </div>
 
-        <div className="mt-4 flex justify-center gap-3">
-          {reviews.map((_, i) => (
-            <button
-              key={i}
-              onClick={() => setIndex(i)}
-              aria-label={`Review ${i + 1}`}
-              className={`h-3 w-3 rounded-full transition ${i === index ? 'bg-cocoa' : 'border-2 border-cocoa/60 bg-transparent'}`}
-            />
-          ))}
+        <div className="mt-4 flex justify-center">
+          <CarouselDots
+            total={reviews.length}
+            activeIndex={index}
+            onSelect={setIndex}
+            label="review"
+          />
         </div>
         <div className="mt-4 flex justify-center gap-4 lg:hidden">
           <button

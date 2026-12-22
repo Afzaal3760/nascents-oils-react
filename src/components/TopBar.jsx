@@ -17,7 +17,7 @@ export default function TopBar({ cartCount, onCartOpen, onSearchOpen }) {
 
   return (
     <>
-      <div className="fixed inset-x-0 top-0 z-[70] h-[37px] bg-cocoa text-white">
+      <div className="relative z-[70] h-[37px] bg-cocoa text-white">
         <div className="container-x flex h-full items-center justify-center gap-4 text-center">
           <span className="hidden h-px w-16 bg-tan/70 sm:block" />
           <p className="flex items-center gap-2 sm:text-[11px] text-[10px] font-medium tracking-[0.08em] sm:text-xs">
@@ -27,9 +27,8 @@ export default function TopBar({ cartCount, onCartOpen, onSearchOpen }) {
           <span className="hidden h-px w-16 bg-tan/70 sm:block" />
         </div>
       </div>
-      <div aria-hidden="true" className="h-[37px]" />
 
-      <header className="sticky top-[37px] z-[60] bg-cream/95 shadow-[0_6px_24px_rgba(54,26,13,0.08)] backdrop-blur">
+      <header className="relative z-[60] bg-cream/95 shadow-[0_6px_24px_rgba(54,26,13,0.08)] backdrop-blur">
         <div className="container-x flex items-center justify-between gap-4 py-4">
             <a href="#home" className="font-serif sm:text-[22px] text-[20px] font-semibold leading-none sm:text-[26px]">
               NaScents Oils<sup className="text-xs font-semibold">®</sup>
