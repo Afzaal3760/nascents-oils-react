@@ -10,7 +10,7 @@ export default function SectionHeading({ eyebrow, title, sub }) {
       className="mx-auto max-w-2xl text-left md:text-center"
     >
       <p className="eyebrow">{eyebrow}</p>
-      <h2 className="mt-4 max-w-[320px] text-balance font-serif text-4xl font-bold leading-tight md:max-w-none sm:text-[44px]">{title}</h2>
+      <h2 className="mt-4 max-w-[320px] text-balance font-serif text-4xl font-bold leading-tight md:max-w-none sm:text-[44px] lg:leading-[1.15]">{title}</h2>
       {sub && <p className="mt-4 leading-relaxed text-cocoa/70 md:mx-auto">{sub}</p>}
     </motion.div>
   );

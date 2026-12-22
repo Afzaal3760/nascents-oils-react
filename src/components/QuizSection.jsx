@@ -13,7 +13,7 @@ export default function QuizSection({ onQuizOpen }) {
           className="max-w-[540px]"
         >
           <p className="eyebrow">Fragrance Discovery</p>
-          <h2 className="mt-4 font-serif text-3xl font-bold leading-[1.08] md:text-3xl lg:text-[56px]">
+          <h2 className="mt-4 font-serif text-3xl font-bold leading-[1.08] md:text-3xl lg:text-[56px] lg:leading-[1.15]">
             Not Sure Which<br />Scent Is Yours?
           </h2>
           <p className="mt-6 sm:text-[17px] text-[14px] leading-relaxed text-cocoa/80">

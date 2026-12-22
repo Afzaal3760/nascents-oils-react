@@ -23,7 +23,7 @@ export default function Reviews() {
           <p className="eyebrow !text-xs !tracking-[0.2em] sm:!text-sm">Customer Reviews</p>
           <span className="h-px w-10 bg-cocoa/45 sm:w-12" />
         </div>
-        <h2 className="mt-2 max-w-[320px] text-balance font-serif text-[32px] font-medium leading-tight md:max-w-none sm:text-[40px] lg:text-[52px]">
+        <h2 className="mt-2 max-w-[320px] text-balance font-serif text-[32px] font-medium leading-tight md:max-w-none sm:text-[40px] lg:text-[52px] lg:leading-[1.15]">
           Words That Stay<br className="md:hidden" /> With Us
         </h2>
       </header>

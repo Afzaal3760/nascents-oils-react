@@ -41,7 +41,7 @@ export default function Newsletter() {
             <p className="eyebrow !text-[14px] !tracking-[0.22em]">Newsletter</p>
             <span className="h-px w-10 bg-cocoa/40 sm:w-12" />
           </div>
-          <h2 className="mt-10 max-w-[320px] text-balance font-serif text-2xl font-bold leading-[1.08] md:text-4xl md:max-w-none lg:mt-12 lg:text-[72px]">
+          <h2 className="mt-10 max-w-[320px] text-balance font-serif text-2xl font-bold leading-[1.08] md:max-w-none md:text-4xl lg:mt-12 lg:text-[72px] lg:leading-[1.15]">
             A Little More Luxury<br />in Your Inbox.
           </h2>
           <p className="mx-auto mt-6 max-w-[650px] leading-[1.25] text-cocoa/75 text-[19px] lg:mt-6 sm:text-[28px]">

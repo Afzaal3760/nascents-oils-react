@@ -27,7 +27,7 @@ export default function Layering() {
           transition={{ duration: 0.6 }}
         >
           <p className="eyebrow">Fragrance Layering</p>
-          <h2 className="mt-4 font-serif text-2xl font-bold leading-[1.1] md:text-4xl lg:text-[54px]">
+          <h2 className="mt-4 font-serif text-2xl font-bold leading-[1.1] md:text-4xl lg:text-[54px] lg:leading-[1.15]">
             Layer Your Scent.<br />Create Your Signature.
           </h2>
           <p className="mt-5 max-w-[520px] text-[16px] leading-relaxed text-cocoa/75">

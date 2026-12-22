@@ -17,7 +17,7 @@ export default function BrandStory() {
           className="max-w-[560px] py-8 sm:py-16"
         >
           <p className="eyebrow">Our Brand Story</p>
-          <h2 className="mt-4 font-serif text-2xl font-bold leading-[1.08] md:text-3xl md:leading-[1.12] lg:text-[56px] lg:leading-[1.12]">
+          <h2 className="mt-4 font-serif text-2xl font-bold leading-[1.08] md:text-3xl md:leading-[1.12] lg:text-[56px] lg:leading-[1.15]">
             More Than a<br />Fragrance. It's Your<br />Signature.
           </h2>
           <p className="mt-6 max-w-[500px] text-[13px] leading-[1.35] text-[#514744] sm:text-[19px]">
