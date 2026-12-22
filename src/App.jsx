@@ -1,6 +1,7 @@
-﻿import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
 import { LuCircleCheck } from 'react-icons/lu';
+import Loader from './components/Loader.jsx';
 import TopBar from './components/TopBar.jsx';
 import Hero from './components/Hero.jsx';
 import Categories from './components/Categories.jsx';
@@ -17,12 +18,18 @@ import SearchOverlay from './components/SearchOverlay.jsx';
 import { products } from './data/products.js';
 
 export default function App() {
+  const [loading, setLoading] = useState(true);
   const [cart, setCart] = useState({});
   const [wishlist, setWishlist] = useState(new Set());
   const [cartOpen, setCartOpen] = useState(false);
   const [quizOpen, setQuizOpen] = useState(false);
   const [searchOpen, setSearchOpen] = useState(false);
   const [toast, setToast] = useState(null);
+
+  useEffect(() => {
+    const timer = setTimeout(() => setLoading(false), 4000);
+    return () => clearTimeout(timer);
+  }, []);
 
   const cartItems = useMemo(
     () =>
@@ -70,6 +77,9 @@ export default function App() {
 
   return (
     <div className="min-h-screen overflow-x-clip bg-white">
+      <AnimatePresence>
+        {loading && <Loader duration={4000} />}
+      </AnimatePresence>
       <TopBar cartCount={cartCount} onCartOpen={() => setCartOpen(true)} onSearchOpen={() => setSearchOpen(true)} />
       <main>
         <Hero onQuizOpen={() => setQuizOpen(true)} />
